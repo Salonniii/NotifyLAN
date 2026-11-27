@@ -62,12 +62,5 @@ The installers add Start-menu and desktop shortcuts and a Windows Firewall rule.
 * Show: online clients list → broadcast → private message (select a client) → HIGH/URGENT popup → VIEW HISTORY → MySQL table
   (`SELECT * FROM notifications;`).
 
-## Java concepts used (for the viva)
-OOP (classes, interface `ServerListener`, enum `Priority`), sockets (TCP `ServerSocket`/`Socket`, UDP `DatagramSocket` broadcast),
-multithreading (thread per client via `ExecutorService`, background connection thread, `SwingUtilities.invokeLater`),
-collections (`ConcurrentHashMap` of online clients, `List`, `DefaultListModel`), JDBC with `PreparedStatement`,
-exception handling (connection failures, MySQL offline → in-memory fallback, auto-reconnect), file handling (`server.properties`),
-serialization (`Notification implements Serializable`).
-
 ## Ports
 TCP 5050 (messages), UDP 5051 (server discovery). If Windows shows a firewall prompt, tick **Private networks** and click **Allow**.
